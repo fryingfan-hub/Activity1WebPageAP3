@@ -1,0 +1,343 @@
+/* =============================
+   GLOBAL GOD LEVEL STYLE
+============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg,#eef3ff,#dbe7ff);
+    color: #0f172a;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =============================
+   LOADER GOD STYLE
+============================= */
+
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.spinner {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 6px solid rgba(56,189,248,0.2);
+    border-top: 6px solid #38bdf8;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* =============================
+   NAVBAR GOD STYLE
+============================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 25px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15,23,42,0.85);
+    backdrop-filter: blur(20px);
+    z-index: 2000;
+    transition: 0.5s;
+}
+
+    .navbar.shrink {
+        padding: 14px 10%;
+        box-shadow: 0 5px 30px rgba(0,0,0,0.2);
+    }
+
+.logo {
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.4s;
+    }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+            transform: translateY(-2px);
+        }
+
+/* =============================
+   HERO GOD TIER
+============================= */
+
+.hero {
+    min-height: 100vh;
+    padding: 140px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at top,#1e293b,#0f172a);
+    color: white;
+}
+
+    /* Ultra Soft Floating Glow */
+
+    .hero::before,
+    .hero::after {
+        content: "";
+        position: absolute;
+        width: 500px;
+        height: 500px;
+        border-radius: 50%;
+        filter: blur(120px);
+        animation: float 12s infinite alternate;
+    }
+
+    .hero::before {
+        background: rgba(56,189,248,0.25);
+        top: -200px;
+        left: -200px;
+    }
+
+    .hero::after {
+        background: rgba(139,92,246,0.25);
+        bottom: -200px;
+        right: -200px;
+    }
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(80px);
+    }
+}
+
+/* Hero Typography */
+
+.hero h1 {
+    font-size: 70px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 22px;
+    opacity: 0.9;
+}
+
+/* Badge */
+
+.badge {
+    margin-top: 35px;
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+    .badge span {
+        background: rgba(255,255,255,0.1);
+        padding: 10px 22px;
+        border-radius: 30px;
+    }
+
+/* CTA Button */
+
+.cta-button {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 18px 45px;
+    border-radius: 14px;
+    background: linear-gradient(135deg,#38bdf8,#0ea5e9);
+    color: white;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+    .cta-button:hover {
+        transform: scale(1.08);
+    }
+
+/* =============================
+   SECTION GOD STYLE
+============================= */
+
+section {
+    padding: 120px 10%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 46px;
+    margin-bottom: 60px;
+}
+
+/* Cards Ultra Premium */
+
+.features-container,
+.creator-list {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 45px;
+}
+
+.card {
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(15px);
+    padding: 45px;
+    border-radius: 28px;
+    text-align: center;
+    transition: 0.5s;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+    .card:hover {
+        transform: translateY(-14px) scale(1.05);
+        box-shadow: 0 25px 60px rgba(56,189,248,0.25);
+    }
+
+/* =============================
+   CONTACT FORM
+============================= */
+
+form {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+input, textarea {
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    font-size: 16px;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+    .submit-btn:hover {
+        background: #38bdf8;
+    }
+
+/* Scroll Button */
+
+#scrollTopBtn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    padding: 16px 20px;
+    border-radius: 50%;
+    border: none;
+    background: #0f172a;
+    color: white;
+    display: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+    #scrollTopBtn:hover {
+        transform: scale(1.2);
+    }
+
+/* Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(90px);
+    transition: 1s ease;
+}
+
+    .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+/* =============================
+   MOBILE GOD RESPONSIVE
+============================= */
+
+@media (max-width: 992px) {
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .features-container,
+    .creator-list {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        color: white;
+        font-size: 30px;
+    }
+
+    .nav-links.show {
+        position: absolute;
+        top: 85px;
+        right: 0;
+        background: #0f172a;
+        flex-direction: column;
+        width: 230px;
+        padding: 25px;
+        border-radius: 16px;
+        display: flex;
+    }
+
+    .features-container,
+    .creator-list {
+        grid-template-columns: 1fr;
+    }
+}
